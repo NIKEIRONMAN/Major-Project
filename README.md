@@ -10,11 +10,11 @@ CareBridge is a healthcare management and doctor appointment frontend. Patients 
 
 ### 1. Sign Up Page
 
-![CareBridge Sign Up](./signup.png)
+![CareBridge Sign Up](./signup.png.jpeg)
 
 ### 2. Sign In Page
 
-![CareBridge Sign In](./signin.png)
+![CareBridge Sign In](./signin.png.jpeg)
 
 ### 3. Contact Us Page
 
