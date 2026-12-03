@@ -1,0 +1,14 @@
+@import url(app.css);
+
+.notif-section {
+  height: 70vh;
+  justify-content: flex-start;
+}
+
+.disable-btn {
+  cursor: no-drop;
+}
+
+.disable-btn:hover {
+  background-color: #a8b8c5 !important;
+}

@@ -1,0 +1,51 @@
+.register-section#contact,
+.register-section.apply-doctor {
+  min-height: auto;
+  padding: 5rem 1.25rem;
+  background:
+    radial-gradient(ellipse at 10% 12%, rgba(21, 157, 162, 0.12), transparent 34%),
+    var(--light-blue);
+}
+
+.contact-container,
+.register-container.contact {
+  flex-direction: column;
+  gap: 1.5rem;
+  width: min(100%, 560px);
+  padding: clamp(1.75rem, 5vw, 2.75rem);
+  background: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-left: 5px solid var(--accent-teal);
+  border-radius: 1.1rem 1.1rem 1.1rem 3.2rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.contact-kicker {
+  margin-bottom: -0.75rem;
+  color: var(--accent-teal);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.contact-intro {
+  max-width: 370px;
+  margin-top: -1rem;
+  text-align: center;
+}
+
+.contact-container .register-form,
+.register-container.contact .register-form {
+  width: 100%;
+}
+
+.apply-doctor {
+  min-height: 65vh;
+}
+
+@media (max-width: 600px) {
+  .register-section#contact,
+  .register-section.apply-doctor {
+    padding: 3.5rem 1rem;
+  }
+}

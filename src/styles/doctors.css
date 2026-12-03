@@ -1,0 +1,36 @@
+.doctors {
+  min-height: 55vh;
+  margin-bottom: 5rem;
+  align-items: stretch;
+}
+
+.doctors .page-heading {
+  align-self: center;
+}
+
+.doctors-card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 1.4rem;
+  width: 100%;
+}
+
+.doctors-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  width: min(100%, 620px);
+  margin: 0 auto;
+  padding: 2rem;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 1rem;
+  border-radius: 0.9rem 0.9rem 0.9rem 2.2rem;
+  box-shadow: 0 8px 26px rgba(28, 73, 101, 0.05);
+  text-align: center;
+}
+
+.doctors-error p {
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,25 @@
+.apply-doctor-section {
+  width: min(90%, 520px);
+  margin: 3rem auto;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 1.3rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.apply-doctor-container {
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+option {
+  text-transform: capitalize;
+}
+
+@media (max-width: 600px) {
+  .apply-doctor-section {
+    width: 92%;
+  }
+}

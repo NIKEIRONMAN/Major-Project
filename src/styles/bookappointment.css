@@ -1,0 +1,50 @@
+.modal {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  min-height: 100vh;
+  padding: 1.25rem;
+  background: rgba(17, 47, 70, 0.68);
+  backdrop-filter: blur(7px);
+  z-index: 50;
+}
+
+.modal__content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  width: min(100%, 460px);
+  padding: 2rem;
+  color: var(--bold-text-color);
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 0.9rem 0.9rem 0.9rem 2.5rem;
+  box-shadow: 0 24px 70px rgba(13, 43, 68, 0.24);
+}
+
+.modal__content .btn {
+  font-size: 0.95rem;
+}
+
+.close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  color: var(--light-text-color);
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.close-btn:hover {
+  color: var(--bold-text-color);
+}
+
+.book {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+}

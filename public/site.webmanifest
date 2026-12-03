@@ -1,0 +1,14 @@
+{
+  "name": "CareBridge | Healthcare Management & Doctor Appointment Platform",
+  "short_name": "CareBridge",
+  "icons": [
+    {
+      "src": "/carebridge-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#1769a8",
+  "background_color": "#f2f7fb",
+  "display": "standalone"
+}
