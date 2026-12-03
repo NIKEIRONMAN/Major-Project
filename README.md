@@ -6,6 +6,20 @@ CareBridge is a healthcare management and doctor appointment frontend. Patients 
 
 ![CareBridge homepage preview](./screenshots/carebridge-home.png)
 
+## 📸 Project UI Screenshots
+
+### 1. Sign Up Page
+
+![CareBridge Sign Up](./signup.png)
+
+### 2. Sign In Page
+
+![CareBridge Sign In](./signin.png)
+
+### 3. Contact Us Page
+
+![CareBridge Contact Us](./contact.png)
+
 ## Features
 
 - Responsive CareBridge homepage and navigation
